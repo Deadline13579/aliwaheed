@@ -28,7 +28,7 @@ button{min-height:48px;padding:0 22px;margin:0 10px 0 0;border:1px solid #2b2723
 <h2>Waiting for you</h2><div id="pending"></div>
 <h2>On the website</h2><div id="approved"></div>
 </div>
-<p style="margin-top:56px"><button id="out" hidden>Sign out</button></p>
+<p style="margin-top:56px"><button id="again" hidden>Refresh</button><button id="out" hidden>Sign out</button></p>
 </main>
 <script type="module">
 const V='https://www.gstatic.com/firebasejs/13.5.1/firebase-',$=i=>document.getElementById(i),say=t=>$('note').textContent=t;
@@ -54,9 +54,13 @@ async function load(){
   }
 }
 $('in').onclick=async()=>{try{await A.signInWithPopup(auth,new A.GoogleAuthProvider())}catch(e){say(e.code==='auth/unauthorized-domain'?'This website address is not yet allowed in Firebase. Add it under Authentication, Settings, Authorized domains.':e.code==='auth/popup-closed-by-user'||e.code==='auth/cancelled-popup-request'?'Sign-in was closed before it finished.':'Sign-in did not work ('+(e.code||'unknown')+'). Try opening this page in Safari.')}};
+let busy=false;
+const fresh=async()=>{if(busy||$('desk').hidden)return;busy=true;$('again').disabled=true;try{await load();say('Signed in as '+auth.currentUser.email)}catch{say('Could not refresh. Please check your connection.')}busy=false;$('again').disabled=false};
+$('again').onclick=fresh;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)fresh()});addEventListener('pageshow',e=>{if(e.persisted)fresh()});
 $('out').onclick=()=>A.signOut(auth);
 A.onAuthStateChanged(auth,async u=>{
-  $('gate').hidden=!!u;$('out').hidden=!u;$('desk').hidden=true;
+  $('gate').hidden=!!u;$('out').hidden=!u;$('again').hidden=!u;$('desk').hidden=true;
   if(!u)return say('This page is only for Ali. Sign in to see your likes and approve comments.');
   say('Loading…');
   try{await load();$('desk').hidden=false;say('Signed in as '+u.email)}

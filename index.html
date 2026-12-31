@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 {
 const check=async()=>{try{
   if(document.hidden||[...document.querySelectorAll('input,textarea')].some(x=>x.value))return;
-  const mine='4cb6dcfd57',r=await fetch('version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
+  const mine='c4d633db3c',r=await fetch('version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const now=(await r.text()).trim(),k='tried:'+location.pathname;
   if(now===mine||sessionStorage.getItem(k)===now)return;
   sessionStorage.setItem(k,now);await fetch(location.pathname,{cache:'reload'});
@@ -76,24 +76,24 @@ document.addEventListener('visibilitychange',check);addEventListener('pageshow',
 <article class="slide" style="flex: 0 0 100%; min-width: 0; scroll-snap-align: start">
 <p style="margin: 0; color: #6a5d54">21 Rajab 1448<br>30 december 2026</p>
 <p style="margin: 6px 0 0; color: #6a5d54">6 minute read</p>
-<h3 style="margin: 14px 0 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6cqi, 60px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance"><a href="letter-to-a-stranger/?v=4cb6">Letter to a Stranger and their reply</a></h3>
-<a href="letter-to-a-stranger/?v=4cb6" tabindex="-1" aria-hidden="true" style="display: block; margin-top: clamp(20px, 2.4cqi, 32px)"><img class="thumb" src="assets/letter-in-a-bottle.jpg?v=43583bd4" alt="" width="1920" height="1080" style="display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover"></a>
+<h3 style="margin: 14px 0 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6cqi, 60px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance"><a href="letter-to-a-stranger/?v=c4d6">Letter to a Stranger and their reply</a></h3>
+<a href="letter-to-a-stranger/?v=c4d6" tabindex="-1" aria-hidden="true" style="display: block; margin-top: clamp(20px, 2.4cqi, 32px)"><img class="thumb" src="assets/letter-in-a-bottle.jpg?v=43583bd4" alt="" width="1920" height="1080" style="display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover"></a>
 <p style="margin: 22px 0 0; max-width: 33em; font-family: Newsreader, Georgia, serif; font-size: clamp(20px, 1.7cqi, 22px); line-height: 1.6; color: #453c36">There is an app called "lettie" where people can send messages into the world of the app and some users of the app will come across the message you sent out. It is up to them to reply to you or not.</p>
-<div style="margin: 18px 0 0; display: flex; justify-content: space-between; align-items: center; gap: 12px"><a href="letter-to-a-stranger/?v=4cb6" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #2b2723; border-radius: 24px; color: #2b2723; font: 500 16px/1.2 Inter, system-ui, sans-serif; text-decoration: none; white-space: nowrap">Read the article</a>
+<div style="margin: 18px 0 0; display: flex; justify-content: space-between; align-items: center; gap: 12px"><a href="letter-to-a-stranger/?v=c4d6" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #2b2723; border-radius: 24px; color: #2b2723; font: 500 16px/1.2 Inter, system-ui, sans-serif; text-decoration: none; white-space: nowrap">Read the article</a>
 <button type="button" class="sh" data-slug="letter-to-a-stranger" data-title="Letter to a Stranger and their reply" aria-label="Share: Letter to a Stranger and their reply" aria-expanded="false" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #2b2723; border-radius: 24px; background: transparent; color: #2b2723; font: 500 16px/1.2 Inter, system-ui, sans-serif; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12 V2 M6 5.5 L10 2 L14 5.5 M5 9 H3.5 V18 H16.5 V9 H15"></path></svg>Share</button></div>
 <div class="shmenu" hidden style="margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 26px; font-weight: 500; line-height: 44px"><a target="_blank" rel="noopener" href="#">WhatsApp</a><a target="_blank" rel="noopener" href="#">X</a><a href="#">Email</a><button type="button" style="padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer">Copy link</button></div>
 </article>
 <article class="slide" style="flex: 0 0 100%; min-width: 0; scroll-snap-align: start">
 <p style="margin: 0; color: #6a5d54">21 Rajab 1448<br>30 december 2026</p>
 <p style="margin: 6px 0 0; color: #6a5d54">12 minute read</p>
-<h3 style="margin: 14px 0 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6cqi, 60px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance"><a href="returned-to-allah/?v=4cb6">Story of a drug addict who Returned to Allah</a></h3>
-<a href="returned-to-allah/?v=4cb6" tabindex="-1" aria-hidden="true" style="display: block; margin-top: clamp(20px, 2.4cqi, 32px)"><span class="thumb" style="display: block; width: 100%; aspect-ratio: 21 / 9; position: relative; overflow: hidden; background: #1b2e3b">
+<h3 style="margin: 14px 0 0; font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6cqi, 60px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance"><a href="returned-to-allah/?v=c4d6">Story of a drug addict who Returned to Allah</a></h3>
+<a href="returned-to-allah/?v=c4d6" tabindex="-1" aria-hidden="true" style="display: block; margin-top: clamp(20px, 2.4cqi, 32px)"><span class="thumb" style="display: block; width: 100%; aspect-ratio: 21 / 9; position: relative; overflow: hidden; background: #1b2e3b">
 <img src="assets/wael-ghonim-background.jpg?v=6e85b1e0" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
 <img src="assets/wael-ghonim-then-and-now.jpg?v=c61cabeb" alt="" width="1268" height="710" style="position: absolute; left: 5%; top: 5%; width: 90%; height: 90%; object-fit: contain">
 </span></a>
 <p style="margin: 22px 0 0; max-width: 33em; font-family: Newsreader, Georgia, serif; font-size: clamp(20px, 1.7cqi, 22px); line-height: 1.6; color: #453c36">Abdulrahman Taqi al-Saghir writes the following about Wael Ghonim (the main character of the story)</p>
 <p style="margin: 22px 0 0; max-width: 33em; font-family: Newsreader, Georgia, serif; font-size: clamp(20px, 1.7cqi, 22px); line-height: 1.6; color: #453c36">Does God make a person’s life in this world harder to bring them back to Him?</p>
-<div style="margin: 18px 0 0; display: flex; justify-content: space-between; align-items: center; gap: 12px"><a href="returned-to-allah/?v=4cb6" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #2b2723; border-radius: 24px; color: #2b2723; font: 500 16px/1.2 Inter, system-ui, sans-serif; text-decoration: none; white-space: nowrap">Read the article</a>
+<div style="margin: 18px 0 0; display: flex; justify-content: space-between; align-items: center; gap: 12px"><a href="returned-to-allah/?v=c4d6" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #2b2723; border-radius: 24px; color: #2b2723; font: 500 16px/1.2 Inter, system-ui, sans-serif; text-decoration: none; white-space: nowrap">Read the article</a>
 <button type="button" class="sh" data-slug="returned-to-allah" data-title="Story of a drug addict who Returned to Allah" aria-label="Share: Story of a drug addict who Returned to Allah" aria-expanded="false" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #2b2723; border-radius: 24px; background: transparent; color: #2b2723; font: 500 16px/1.2 Inter, system-ui, sans-serif; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12 V2 M6 5.5 L10 2 L14 5.5 M5 9 H3.5 V18 H16.5 V9 H15"></path></svg>Share</button></div>
 <div class="shmenu" hidden style="margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 26px; font-weight: 500; line-height: 44px"><a target="_blank" rel="noopener" href="#">WhatsApp</a><a target="_blank" rel="noopener" href="#">X</a><a href="#">Email</a><button type="button" style="padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer">Copy link</button></div>
 </article>
@@ -102,9 +102,14 @@ document.addEventListener('visibilitychange',check);addEventListener('pageshow',
 </section>
 
 <section id="poems" style="background: #1b2e3b; color: #fdf5ee">
-<div class="row" style="row-gap: 48px !important; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); column-gap: 32px; max-width: 1240px; margin: 0 auto; padding: clamp(64px, 8cqi, 112px) clamp(20px, 5cqi, 64px)">
-<h2 style="font-size: clamp(24px, 2vw, 28px); line-height: 1.2; margin: 0; font-weight: 500; ">Poem</h2>
-<div>
+<div class="row" style="row-gap: 38px !important; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); column-gap: 32px; max-width: 1240px; margin: 0 auto; padding: clamp(64px, 8cqi, 112px) clamp(20px, 5cqi, 64px)">
+<div class="ahead" style="display: flex; flex-direction: column; align-items: flex-start; gap: 20px"><h2 style="font-size: clamp(24px, 2vw, 28px); line-height: 1.2; margin: 0; font-weight: 500; ">Poem</h2><div class="actl" style="display: flex; align-items: center; gap: 10px">
+<button type="button" id="pprev" aria-label="Previous poem" style="width: 48px; height: 48px; padding: 0; display: grid; place-items: center; border: 1px solid #fdf5ee; border-radius: 50%; background: transparent; color: #fdf5ee; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 L6 10 L12 16"></path></svg></button>
+<button type="button" id="pnext" aria-label="Next poem" style="width: 48px; height: 48px; padding: 0; display: grid; place-items: center; border: 1px solid #fdf5ee; border-radius: 50%; background: transparent; color: #fdf5ee; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 L14 10 L8 16"></path></svg></button>
+<span id="pcount" aria-live="polite" style="margin-left: 6px; color: #cfdbe2">1 of 2</span>
+</div></div>
+<div class="track" id="ptrack" tabindex="0" role="region" aria-label="Poems, swipe sideways for the next one" style="display: flex; gap: 40px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; min-width: 0">
+<article class="slide" style="flex: 0 0 100%; min-width: 0; scroll-snap-align: start">
 <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.6; color: #cfdbe2">21 Rajab 1448<br>30 december 2026</p>
 <h3 style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 300; font-size: clamp(46px, 7.4cqi, 100px); line-height: 1.02; letter-spacing: -0.03em">A Ship without Sail</h3>
 <div style="margin-top: clamp(36px, 4.4cqi, 60px); max-width: 28em; text-wrap: pretty; display: flex; flex-direction: column; gap: 26px; font-family: Newsreader, Georgia, serif; font-size: clamp(23px, 2.1cqi, 29px); line-height: 1.45">
@@ -114,8 +119,9 @@ document.addEventListener('visibilitychange',check);addEventListener('pageshow',
 <p style="margin: 0">Only Time will tell the fate of the ship. Either with good fortune or bad fortune.</p>
 </div>
 <p style="margin: 36px 0 0; font-family: Newsreader, Georgia, serif; font-size: clamp(26px, 2.4cqi, 32px); line-height: 1.2">Ali Waheed</p>
-<a id="savepoem" href="assets/a-ship-without-sail-ali-waheed.jpg?v=976a036a" download="A Ship without Sail - Ali Waheed.jpg" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 32px; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #fdf5ee; border-radius: 24px; color: #fdf5ee; font: 500 16px/1.2 Inter, system-ui, sans-serif; text-decoration: none; white-space: nowrap"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2 V12 M6 8.5 L10 12 L14 8.5 M3.5 13 V18 H16.5 V13"></path></svg>Save image</a>
-<p id="savenote" role="status" style="margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: #cfdbe2" hidden></p>
+<a class="savepoem" href="assets/a-ship-without-sail-ali-waheed.jpg?v=976a036a" download="A Ship without Sail - Ali Waheed.jpg" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 32px; min-height: 48px; box-sizing: border-box; padding: 0 18px; border: 1px solid #fdf5ee; border-radius: 24px; color: #fdf5ee; font: 500 16px/1.2 Inter, system-ui, sans-serif; text-decoration: none; white-space: nowrap"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2 V12 M6 8.5 L10 12 L14 8.5 M3.5 13 V18 H16.5 V13"></path></svg>Save image</a>
+<p role="status" style="margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: #cfdbe2" hidden></p>
+</article>
 </div>
 </div>
 </section>
@@ -157,7 +163,7 @@ document.addEventListener('visibilitychange',check);addEventListener('pageshow',
 <script>
 {
 // iPhone and iPad: open the share sheet, where "Save Image" puts the picture in Photos. Everything else downloads the file.
-const a=document.getElementById('savepoem'),n=document.getElementById('savenote'),ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+for(const a of document.querySelectorAll('.savepoem')){const n=a.nextElementSibling,ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 let file;const get=()=>file||=fetch(a.href).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>new File([b],a.download,{type:'image/jpeg'})).catch(e=>{file=null;throw e});
 if(ios&&navigator.canShare){
   new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();get().catch(()=>{})}},{rootMargin:'300px'}).observe(a);
@@ -165,7 +171,7 @@ if(ios&&navigator.canShare){
     try{const f=await get();if(!navigator.canShare({files:[f]}))throw 0;n.textContent='Choose Save Image to keep it in Photos.';n.hidden=false;await navigator.share({files:[f]})}
     catch(x){if(x&&x.name==='AbortError')return;n.hidden=true;location.href=a.href}};
 }
-}
+}}
 {
 for(const b of document.querySelectorAll('.sh')){
   const box=b.parentElement.nextElementSibling,[wa,tw,em,copy]=box.children,title=b.dataset.title,here=location.origin+location.pathname,url=b.dataset.slug?new URL(b.dataset.slug+'/',here).href:here,line=title+', by Ali Waheed',q=encodeURIComponent;
@@ -175,14 +181,16 @@ for(const b of document.querySelectorAll('.sh')){
     box.hidden=!box.hidden;b.setAttribute('aria-expanded',!box.hidden)};
   copy.onclick=async()=>{try{await navigator.clipboard.writeText(url);copy.textContent='Link copied'}catch{copy.textContent='Could not copy'}setTimeout(()=>copy.textContent='Copy link',2500)};
 }
-const $=i=>document.getElementById(i),t=$('track'),pv=$('aprev'),nx=$('anext'),ct=$('acount');
+for(const ids of [['track','aprev','anext','acount'],['ptrack','pprev','pnext','pcount']]){
+const [t,pv,nx,ct]=ids.map(i=>document.getElementById(i));
 const n=t.children.length,span=()=>t.scrollWidth-t.clientWidth;let at=0;
 const show=()=>{at=span()>0?Math.round(t.scrollLeft/span()*(n-1)):0;const s=at+1+' of '+n;if(ct.textContent!==s)ct.textContent=s;pv.style.opacity=at?1:.35;nx.style.opacity=at<n-1?1:.35};
-const step=d=>t.scrollTo({left:span()*Math.max(0,Math.min(n-1,at+d))/(n-1),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const step=d=>n>1&&t.scrollTo({left:span()*Math.max(0,Math.min(n-1,at+d))/(n-1),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 pv.onclick=()=>step(-1);nx.onclick=()=>step(1);
 t.addEventListener('scroll',show,{passive:true});
 t.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();step(d)}});
-if(n<2)pv.parentElement.hidden=true;else show();
+show();
+}
 }
 </script>
 </body>

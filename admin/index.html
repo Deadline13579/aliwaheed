@@ -16,6 +16,16 @@ p{margin:12px 0 0}.soft{color:#6a5d54}
 .c{padding:24px 0;border-bottom:1px solid #e3cdbd}.c p{margin:0}.c .t{margin:8px 0 16px;font:400 20px/1.6 Newsreader,Georgia,serif;white-space:pre-line;overflow-wrap:anywhere}
 button{min-height:48px;padding:0 22px;margin:0 10px 0 0;border:1px solid #2b2723;border-radius:24px;background:none;color:#2b2723;font:500 16px/1.2 Inter,system-ui,sans-serif;cursor:pointer}button.go{background:#1b2e3b;border-color:#1b2e3b;color:#fdf5ee}button:disabled{opacity:.5}
 </style>
+<script>
+// if this phone kept an older copy of the page, fetch the new one
+(async()=>{try{
+  const mine='be4963374a',r=await fetch('../version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
+  const now=(await r.text()).trim(),k='tried:'+location.pathname;
+  if(now===mine||sessionStorage.getItem(k)===now)return;
+  sessionStorage.setItem(k,now);await fetch(location.pathname,{cache:'reload'});
+  if(location.search)location.replace(location.pathname+location.hash);else location.reload();
+}catch{}})();
+</script>
 </head>
 <body>
 <header><div><a href="../">Ali Waheed</a></div></header>

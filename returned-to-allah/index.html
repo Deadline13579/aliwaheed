@@ -26,6 +26,16 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 .track{scrollbar-width:none}.track::-webkit-scrollbar{display:none}
 @container (max-width:760px){.letter{margin:0 -20px !important;padding:28px 20px !important}}
 </style>
+<script>
+// if this phone kept an older copy of the page, fetch the new one
+(async()=>{try{
+  const mine='be4963374a',r=await fetch('../version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
+  const now=(await r.text()).trim(),k='tried:'+location.pathname;
+  if(now===mine||sessionStorage.getItem(k)===now)return;
+  sessionStorage.setItem(k,now);await fetch(location.pathname,{cache:'reload'});
+  if(location.search)location.replace(location.pathname+location.hash);else location.reload();
+}catch{}})();
+</script>
 </head>
 <body>
 
@@ -155,14 +165,14 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 <script>
 {
 for(const b of document.querySelectorAll('.sh')){
-  const box=b.parentElement.nextElementSibling,[wa,tw,em,copy]=box.children,title=b.dataset.title,here=location.href.split('#')[0],url=b.dataset.slug?new URL(b.dataset.slug+'/',here).href:here,line=title+', by Ali Waheed',q=encodeURIComponent;
+  const box=b.parentElement.nextElementSibling,[wa,tw,em,copy]=box.children,title=b.dataset.title,here=location.origin+location.pathname,url=b.dataset.slug?new URL(b.dataset.slug+'/',here).href:here,line=title+', by Ali Waheed',q=encodeURIComponent;
   wa.href='https://wa.me/?text='+q(line+' '+url);tw.href='https://x.com/intent/post?text='+q(line)+'&url='+q(url);em.href='mailto:?subject='+q(line)+'&body='+q(url);
   b.onclick=async()=>{
     if(box.hidden&&navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title,url});return}catch(e){if(e.name==='AbortError')return}}
     box.hidden=!box.hidden;b.setAttribute('aria-expanded',!box.hidden)};
   copy.onclick=async()=>{try{await navigator.clipboard.writeText(url);copy.textContent='Link copied'}catch{copy.textContent='Could not copy'}setTimeout(()=>copy.textContent='Copy link',2500)};
 }
-const $=i=>document.getElementById(i),url=location.href.split('#')[0],title='Story of a drug addict who Returned to Allah',line=title+', by Ali Waheed',q=encodeURIComponent;
+const $=i=>document.getElementById(i),url=location.origin+location.pathname,title='Story of a drug addict who Returned to Allah',line=title+', by Ali Waheed',q=encodeURIComponent;
 $('wa').href='https://wa.me/?text='+q(line+' '+url);$('tw').href='https://x.com/intent/post?text='+q(line)+'&url='+q(url);$('em').href='mailto:?subject='+q(line)+'&body='+q(url);
 $('share').onclick=async()=>{
   const box=$('shares');

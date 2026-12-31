@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 {
 const check=async()=>{try{
   if(document.hidden||[...document.querySelectorAll('input,textarea')].some(x=>x.value))return;
-  const mine='c4d633db3c',r=await fetch('../version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
+  const mine='6859553310',r=await fetch('../version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const now=(await r.text()).trim(),k='tried:'+location.pathname;
   if(now===mine||sessionStorage.getItem(k)===now)return;
   sessionStorage.setItem(k,now);await fetch(location.pathname,{cache:'reload'});

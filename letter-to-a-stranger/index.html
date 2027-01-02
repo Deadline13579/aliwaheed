@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-unde
 {
 const check=async()=>{try{
   if(document.hidden||[...document.querySelectorAll('input,textarea')].some(x=>x.value))return;
-  const mine='a0841e30d7',r=await fetch('../version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
+  const mine='33260e35bb',r=await fetch('../version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;
   const now=(await r.text()).trim(),k='tried:'+location.pathname;
   if(now===mine||sessionStorage.getItem(k)===now)return;
   sessionStorage.setItem(k,now);await fetch(location.pathname,{cache:'reload'});
@@ -77,7 +77,7 @@ document.addEventListener('visibilitychange',check);addEventListener('pageshow',
 <p style="margin: 0">Only Time will tell the fate of the ship. Either with good fortune or bad fortune."</p>
 </blockquote>
 <div style="display: flex; flex-direction: column; gap: 1.15em">
-<p style="margin: 0">After the message was written i was certain that someone will definitely reply to this letter, so i waited. The feature of the app is that of when one sends a message it takes real world time for the message to arrive at a person's screen. It depends how many hours later a person would find it and when one does find it the reply to my first letter also takes real world time to arrive to my screen. Roughly 3 to 6 hours is the waiting period which mimics real world situations to some extent regarding the time it takes a person to come across a message you sent.</p>
+<p style="margin: 0">After the message was sent i was certain that someone will definitely reply to this letter, so i waited. The feature of the app is that of when one sends a message it takes real world time for the message to arrive at a person's screen. It depends how many hours later a person would find it and when one does find it the reply to my first letter also takes real world time to arrive to my screen. Roughly 3 to 6 hours is the waiting period which mimics real world situations to some extent regarding the time it takes a person to come across a message you sent.</p>
 <p style="margin: 0">So after a period of time, the reply came. Here is the reply:</p>
 </div>
 <blockquote class="letter" style="margin: 0 -40px; padding: 36px 40px; background: #1b2e3b; color: #fdf5ee; display: flex; flex-direction: column; gap: 1.15em">
